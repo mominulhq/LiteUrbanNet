@@ -1,0 +1,13 @@
+# Python >= 3.10 (tested with 3.12). Install PyTorch for your CUDA version first:
+#   https://pytorch.org/get-started/locally/   (tested: torch 2.11.0 + CUDA 12.8, torchvision 0.26.0)
+torch>=2.4
+torchvision>=0.19
+segmentation-models-pytorch==0.6.0
+timm>=1.0
+einops>=0.7
+numpy>=1.26
+pandas>=2.2
+opencv-python>=4.9
+matplotlib>=3.8
+tqdm>=4.66
+psutil>=5.9

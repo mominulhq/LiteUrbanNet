@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below. The accompanying paper is in preparation; this file will be updated on publication."
+title: "LiteUrbanNet: lightweight land-cover segmentation under latency constraints and urban-rural domain shift"
+type: software
+authors:
+  - family-names: Haque
+    given-names: Md Mominul
+    affiliation: "Universiti Teknologi PETRONAS"
+  - family-names: Sebastian
+    given-names: Patrick
+    affiliation: "Universiti Teknologi PETRONAS"
+  - family-names: Mahamad
+    given-names: Saipunidzam
+    affiliation: "Universiti Teknologi PETRONAS"
+repository-code: "https://github.com/mominulhq/LiteUrbanNet"
+license: GPL-3.0
+version: 1.0.0
+keywords:
+  - land-cover segmentation
+  - lightweight networks
+  - remote sensing
+  - test-time adaptation
+  - calibration

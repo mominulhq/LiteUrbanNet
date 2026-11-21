@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# datasets (download separately, see README)
+data/
+
+# experiment outputs: runs, checkpoints, logs, caches, tables and figures
+work/*
+!work/splits/
+*.pt
+*.pth
+*.ckpt
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
